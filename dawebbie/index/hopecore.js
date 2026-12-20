@@ -48,7 +48,18 @@ if (img) {
     "/index/hopecore/whatis.jpg",
     "/index/hopecore/windshield.jpg",
     "/index/hopecore/youareloved.png",
-    "/index/hopecore/yourresponsibility.jpg"
+    "/index/hopecore/yourresponsibility.jpg",
+    "/index/hopecore/allmyfriendsmakeit.jpg",
+    "/index/hopecore/bethegood.jpg",
+    "/index/hopecore/beyou.jpg",
+    "/index/hopecore/defineyou.jpg",
+    "/index/hopecore/feeldifferent.jpg",
+    "/index/hopecore/feelings.jpg",
+    "/index/hopecore/livewhilesurviving.jpg",
+    "/index/hopecore/lovewedeserve.jpg",
+    "/index/hopecore/mapreroute.jpg",
+    "/index/hopecore/priorities.jpg",
+    "/index/hopecore/theywillfindyou.jpg"
   ];
 
   let currentIndex = 0;
