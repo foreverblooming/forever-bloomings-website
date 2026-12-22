@@ -137,9 +137,9 @@ body {
   left: 20%;
   height: auto;
   
-  padding: 25% 16px 25%;
+  padding: auto 16px auto;
   
-  background-image: url(/backgrounds/pinkflowerstexture3_128x128.png);
+  background-image: url(/backgrounds/pinkflowerstexture3.1_128x128.png);
   /* shoutout to the doll archive !! :DDD https://dollarchive.neocities.org/compendium */
   
   border: 21px solid transparent;
@@ -161,9 +161,9 @@ body {
   width: 80%;
   left: 10%;
   height: auto;
-  padding: 25% 16px 25%;
+  padding: auto 16px auto;
   
-  background-image: url(/backgrounds/pinkflowerstexture3_128x128.png);
+  background-image: url(/backgrounds/pinkflowerstexture3.1_128x128.png);
   /* shoutout to the doll archive !! :DDD https://dollarchive.neocities.org/compendium */
   
   border: 21px solid transparent;
